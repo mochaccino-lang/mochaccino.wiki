@@ -1,7 +1,7 @@
-# How to Install Mochaccino (windows)
+# How to Install Mochaccino
 ---
 ### Requirements: <br />
-1.  Linux terminal in windows (this was made on ubuntu), <br />
+1.  Linux terminal in windows (this was made with the ubuntu terminal), <br />
 1.  Linux subsystem for windows turned on, <br />
 1.  dos2unix (`apt-get install dos2unix`), <br />
 1.  nodejs (`apt-get install nodejs`), <br />
