@@ -1,4 +1,4 @@
-# How to Install Mochaccino
+# How to Install Mochaccino (windows)
 ---
 ### Requirements: <br />
 1.  Linux terminal in windows (this was made on ubuntu), <br />
@@ -16,3 +16,4 @@ https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/
 set the name to 'bpc', and set inside the quotes to be '`node /mnt/c/mochaccino/src/compiler.js`' <br>
 * You've successfully installed Mochaccino! <br>
 ---
+If you're installing on ubuntu or another linux distro, just take the first two off of the requirements
